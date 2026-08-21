@@ -1,0 +1,18 @@
+{
+  "input": "data/base_qwen0_5b_test_1000.jsonl",
+  "response_key": "base_response",
+  "disc_model": "roberta-base",
+  "num_prompts": 1000,
+  "train_examples": 1600,
+  "eval_examples": 400,
+  "metrics": {
+    "eval_loss": 0.6931787729263306,
+    "eval_accuracy": 0.5,
+    "eval_f1": 0.6666666666666666,
+    "eval_auc": 0.4918874999999999,
+    "eval_runtime": 2.458,
+    "eval_samples_per_second": 162.733,
+    "eval_steps_per_second": 10.171,
+    "epoch": 5.0
+  }
+}

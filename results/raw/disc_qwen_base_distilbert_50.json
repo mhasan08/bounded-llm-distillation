@@ -1,0 +1,18 @@
+{
+  "input": "data/base_qwen0_5b_test_1000.jsonl",
+  "response_key": "base_response",
+  "disc_model": "distilbert-base-uncased",
+  "num_prompts": 1000,
+  "train_examples": 1600,
+  "eval_examples": 400,
+  "metrics": {
+    "eval_loss": 0.7389810085296631,
+    "eval_accuracy": 0.7425,
+    "eval_f1": 0.7193460490463215,
+    "eval_auc": 0.832575,
+    "eval_runtime": 0.9796,
+    "eval_samples_per_second": 408.316,
+    "eval_steps_per_second": 25.52,
+    "epoch": 5.0
+  }
+}

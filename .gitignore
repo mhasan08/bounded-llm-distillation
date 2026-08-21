@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environments and editors
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Model artifacts and training state
+outputs/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Generated response data (the prompt suite remains tracked)
+data/teacher_*.jsonl
+data/train_*.jsonl
+data/test_*.jsonl
+data/base_*.jsonl
+data/student_*.jsonl
+data/*judged*.jsonl
+data/query_splits/
+
+# Local caches and logs
+.cache/
+wandb/
+logs/
+tmp_cat/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

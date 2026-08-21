@@ -1,0 +1,5 @@
+family,candidate,embedding_similarity
+Qwen,Base,0.788
+Qwen,LoRA,0.862
+Llama,Base,0.814
+Llama,LoRA,0.874

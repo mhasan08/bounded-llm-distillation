@@ -1,0 +1,18 @@
+{
+  "input": "data/base_llama3_2_1b_test_1000.jsonl",
+  "response_key": "base_response",
+  "disc_model": "roberta-base",
+  "num_prompts": 1000,
+  "train_examples": 1600,
+  "eval_examples": 400,
+  "metrics": {
+    "eval_loss": 0.693778395652771,
+    "eval_accuracy": 0.59,
+    "eval_f1": 0.5706806282722513,
+    "eval_auc": 0.651925,
+    "eval_runtime": 2.3998,
+    "eval_samples_per_second": 166.679,
+    "eval_steps_per_second": 10.417,
+    "epoch": 5.0
+  }
+}

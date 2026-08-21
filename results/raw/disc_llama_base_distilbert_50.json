@@ -1,0 +1,18 @@
+{
+  "input": "data/base_llama3_2_1b_test_1000.jsonl",
+  "response_key": "base_response",
+  "disc_model": "distilbert-base-uncased",
+  "num_prompts": 1000,
+  "train_examples": 1600,
+  "eval_examples": 400,
+  "metrics": {
+    "eval_loss": 0.7449131608009338,
+    "eval_accuracy": 0.645,
+    "eval_f1": 0.6282722513089005,
+    "eval_auc": 0.7003999999999999,
+    "eval_runtime": 1.1174,
+    "eval_samples_per_second": 357.987,
+    "eval_steps_per_second": 22.374,
+    "epoch": 5.0
+  }
+}

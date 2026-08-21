@@ -1,0 +1,9 @@
+family,candidate,backbone,accuracy_mean,accuracy_std,auc_mean,auc_std,advantage
+Qwen,Base,DistilBERT,0.778,0.026,0.868,0.026,0.278
+Qwen,LoRA,DistilBERT,0.598,0.009,0.658,0.022,0.098
+Qwen,Base,RoBERTa,0.584,0.119,0.656,0.172,0.084
+Qwen,LoRA,RoBERTa,0.553,0.045,0.594,0.056,0.053
+Llama,Base,DistilBERT,0.649,0.022,0.702,0.023,0.149
+Llama,LoRA,DistilBERT,0.545,0.004,0.566,0.008,0.045
+Llama,Base,RoBERTa,0.657,0.049,0.737,0.063,0.157
+Llama,LoRA,RoBERTa,0.499,0.001,0.527,0.028,0.001

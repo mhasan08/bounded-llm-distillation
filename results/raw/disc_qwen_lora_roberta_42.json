@@ -1,0 +1,18 @@
+{
+  "input": "data/student_qwen0_5b_lora_5k_test_1000.jsonl",
+  "response_key": "student_response",
+  "disc_model": "roberta-base",
+  "num_prompts": 1000,
+  "train_examples": 1600,
+  "eval_examples": 400,
+  "metrics": {
+    "eval_loss": 0.6673818826675415,
+    "eval_accuracy": 0.61,
+    "eval_f1": 0.6548672566371682,
+    "eval_auc": 0.6633,
+    "eval_runtime": 2.3592,
+    "eval_samples_per_second": 169.547,
+    "eval_steps_per_second": 10.597,
+    "epoch": 5.0
+  }
+}

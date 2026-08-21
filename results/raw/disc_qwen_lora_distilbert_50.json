@@ -1,0 +1,18 @@
+{
+  "input": "data/student_qwen0_5b_lora_5k_test_1000.jsonl",
+  "response_key": "student_response",
+  "disc_model": "distilbert-base-uncased",
+  "num_prompts": 1000,
+  "train_examples": 1600,
+  "eval_examples": 400,
+  "metrics": {
+    "eval_loss": 0.6882895827293396,
+    "eval_accuracy": 0.585,
+    "eval_f1": 0.5891089108910891,
+    "eval_auc": 0.6342125,
+    "eval_runtime": 0.9601,
+    "eval_samples_per_second": 416.623,
+    "eval_steps_per_second": 26.039,
+    "epoch": 5.0
+  }
+}

@@ -1,0 +1,12 @@
+strategy,budget,embedding_similarity,refusal_agreement,length_ratio,bullet_match
+Random,500,0.8338,0.8610,1.109,0.9130
+Random,1000,0.8451,0.8780,1.104,0.9420
+Random,2000,0.8533,0.8640,1.073,0.9565
+Random,4000,0.8625,0.8760,1.070,0.9565
+Global disagreement,500,0.8362,0.8690,1.139,0.9565
+Global disagreement,1000,0.8449,0.8580,1.124,0.9420
+Global disagreement,2000,0.8515,0.8700,1.081,0.9565
+Global disagreement,4000,0.8597,0.8700,1.087,0.9565
+Balanced disagreement,1000,0.8455,0.8740,1.087,0.9710
+Balanced disagreement,2000,0.8511,0.8680,1.067,0.9565
+Balanced disagreement,4000,0.8615,0.8790,1.074,0.9565
