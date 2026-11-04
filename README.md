@@ -1,6 +1,7 @@
 # Bounded Behavioral Indistinguishability for Black-Box LLM Distillation
 
 [![arXiv](https://img.shields.io/badge/arXiv-2605.30448-b31b1b.svg)](https://arxiv.org/abs/2605.30448)
+[![Springer](https://img.shields.io/badge/Springer-10.1007%2F978--3--032--44176--8__27-6f9f43.svg)](https://doi.org/10.1007/978-3-032-44176-8_27)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -14,6 +15,12 @@ student? The repository contains the 5,000-prompt behavioral probe suite,
 LoRA-distillation pipeline, learned-discriminator evaluations, pairwise
 teacher-identification protocol, query-budget experiments, raw result files,
 and plotting code used in the paper.
+
+## Paper and presentation
+
+- **Published paper:** [Springer](https://doi.org/10.1007/978-3-032-44176-8_27)
+- **Open-access preprint:** [arXiv:2605.30448](https://arxiv.org/abs/2605.30448)
+- **MICAI 2026 oral presentation:** [PDF slides](micai-2026/MICAI2026_Presentation.pdf)
 
 ## Bounded behavioral indistinguishability
 
@@ -146,6 +153,9 @@ budgets or metrics.
 │   └── README.md            # JSONL schemas and generated-file map
 ├── docs/
 │   └── REPRODUCIBILITY.md   # End-to-end commands
+├── micai-2026/
+│   ├── MICAI2026_Presentation.pdf  # Oral-presentation slides
+│   └── README.md             # Presentation and publication links
 ├── results/
 │   ├── raw/                 # Three-seed discriminator and budget JSONs
 │   └── summary/             # README-ready CSV tables
@@ -231,12 +241,18 @@ left to future work and is not part of this repository.
 ## Citation
 
 ```bibtex
-@article{hasan2026bounded,
-  title   = {Bounded Behavioral Indistinguishability for Black-Box LLM Distillation},
-  author  = {Hasan, Munawar},
-  journal = {arXiv preprint arXiv:2605.30448},
-  year    = {2026},
-  doi     = {10.48550/arXiv.2605.30448}
+@inproceedings{hasan2026bounded,
+  author    = {Hasan, Munawar},
+  title     = {Bounded Behavioral Indistinguishability for Black-Box LLM Distillation},
+  booktitle = {Advances in Soft Computing},
+  series    = {Lecture Notes in Artificial Intelligence},
+  volume    = {17149},
+  pages     = {451--470},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-44176-8_27},
+  url       = {https://doi.org/10.1007/978-3-032-44176-8_27},
+  note      = {25th Mexican International Conference on Artificial Intelligence (MICAI 2026)}
 }
 ```
 
